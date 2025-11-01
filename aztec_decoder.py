@@ -1,6 +1,8 @@
 import cv2
 from pyzbar.pyzbar import decode
 
+import utils.transport
+import utils.session
 image_path = "C:\Users\Christian\OneDrive\Pictures\Screenshots\Screenshot-2025-11-01-205343.png"
 
 # Load the image
